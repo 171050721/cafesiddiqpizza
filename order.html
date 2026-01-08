@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order - Cafe Siddiq Pizza</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">Cafe Siddiq Pizza</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+      <div class="toggle-wrapper" title="Dark Mode">
+  <input class="toggle-checkbox" id="darkToggle" type="checkbox" aria-label="Toggle dark mode">
+  <div class="toggle-container">
+    <div class="toggle-button">
+      <div class="toggle-button-circles-container">
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+      </div>
+    </div>
+  </div>
+</div>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h1>Order Form</h1>
+    <p class="small">Kindly fill in the form to place an order. 🙂</p>
+
+    <form id="orderForm" class="form">
+      <div>
+        <label>Full Name</label>
+        <input id="name" type="text" placeholder="Your name" />
+        <div id="errName" class="error">Name must be at least 3 characters.</div>
+      </div>
+
+      <div>
+        <label>Phone Number</label>
+        <input id="phone" type="text" placeholder="e.g. 0123456789" />
+        <div id="errPhone" class="error">Enter a valid phone number.</div>
+      </div>
+
+      <div>
+        <label>Choose Pizza</label>
+        <select id="pizza">
+          <option value="">-- Select --</option>
+          <option>Margherita</option>
+          <option>BBQ Chicken</option>
+          <option>Chicken Pepperoni-Style</option>
+          <option>Campus Combo</option>
+        </select>
+        <div id="errPizza" class="error">Please choose a pizza.</div>
+      </div>
+
+      <div>
+        <label>Pickup Time</label>
+        <input id="time" type="time" />
+        <div id="errTime" class="error">Please choose pickup time.</div>
+      </div>
+
+      <button class="btn" type="submit">Submit Order</button>
+    </form>
+  </div>
+
+  <div id="success"></div>
+</div>
+</body>
+</html>

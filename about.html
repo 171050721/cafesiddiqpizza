@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Cafe Siddiq Pizza</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<script async
+  src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD4VU5qMlfhrY5uSuevftPHtJXuFr8joK0&callback=initMap">
+</script>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="logo">Cafe Siddiq Pizza</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+      <div class="toggle-wrapper" title="Dark Mode">
+  <input class="toggle-checkbox" id="darkToggle" type="checkbox" aria-label="Toggle dark mode">
+  <div class="toggle-container">
+    <div class="toggle-button">
+      <div class="toggle-button-circles-container">
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h1>About Us</h1>
+    <p>
+      Cafe Siddiq Pizza is a  pizza business located in Mahallah Siddiq Cafe.
+      We provide wide selection of pizzas that are scrumptious yet affordable for students.
+    </p>
+    <p class="small">
+      Location: Mahallah Siddiq Cafe, IIUM Gombak <br/>
+      Hours: Mon–Sun10:00–22:00<br/>
+      Contact: +60 19-918 3272 
+    </p>
+  </div>
+
+<div class="card">
+  <h2>Locate Us</h2>
+  <p class="small">Find us in Mahallah Siddiq Cafe, IIUM Gombak.</p>
+
+  <div style="border-radius:12px; overflow:hidden; border:1px solid #ddd;">
+    <div id="map" style="width:100%; height:420px;"></div>
+  </div>
+
+  <p class="small" style="margin-top:10px;">
+    <a class="btn" href="https://www.google.com/maps?q=Mahallah%20Siddiq%20Cafe%20IIUM" target="_blank">
+      Open in Google Maps
+    </a>
+  </p>
+</div>
+
+</div>
+</body>
+</html>

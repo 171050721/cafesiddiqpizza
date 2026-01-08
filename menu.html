@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu - Cafe Siddiq Pizza</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Cafe Siddiq Pizza</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+      <div class="toggle-wrapper" title="Dark Mode">
+  <input class="toggle-checkbox" id="darkToggle" type="checkbox" aria-label="Toggle dark mode">
+  <div class="toggle-container">
+    <div class="toggle-button">
+      <div class="toggle-button-circles-container">
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+        <span class="toggle-button-circle"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h1>Menu</h1>
+    <label for="filter">Filter:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="popular">Most Popular</option>
+      <option value="veg">Vegetarian</option>
+      <option value="meat">Meat</option>
+      <option value="fish">Fish</option>
+    </select>
+  </div>
+
+  <div class="grid">
+
+    <div class="card menuItem" data-category="popular veg">
+      <img src="assets/margherita.jpg" alt="Margherita Pizza" class="pizza-img">
+      <h3>Margherita ⭐</h3>
+      <p class="small">Cheese, tomato sauce, basil.</p>
+      <b>RM 12.00</b>
+    </div>
+
+    <div class="card menuItem" data-category="popular meat">
+      <img src="assets/beef.jpg" alt="Beef Pepperoni Pizza" class="pizza-img">
+      <h3>Beef Pepperoni ⭐</h3>
+      <p class="small">Beef pepperoni slices, mozzarella (student deal).</p>
+      <b>RM 10.00</b>
+    </div>
+
+    <div class="card menuItem" data-category="meat">
+      <img src="assets/bbq-chicken.jpg" alt="BBQ Chicken Pizza" class="pizza-img">
+      <h3>BBQ Chicken</h3>
+      <p class="small">BBQ sauce, chicken, onions.</p>
+      <b>RM 16.00</b>
+    </div>
+
+    <div class="card menuItem" data-category="meat">
+      <img src="assets/chicken-pepperoni.jpeg" alt="Chicken Pepperoni Pizza" class="pizza-img">
+      <h3>Chicken Pepperoni</h3>
+      <p class="small">Halal chicken slices, mozzarella.</p>
+      <b>RM 15.00</b>
+    </div>
+
+    <div class="card menuItem" data-category="veg">
+      <img src="assets/mush.jpg" alt="Mushroom and Olive Pizza" class="pizza-img">
+      <h3>Mushroom & Olive</h3>
+      <p class="small">Mushroom, olives, cheese.</p>
+      <b>RM 15.00</b>
+    </div>
+
+    <div class="card menuItem" data-category="fish">
+      <img src="assets/tuna.jpg" alt="Tuna and Onion Pizza" class="pizza-img">
+      <h3>Tuna & Onion</h3>
+      <p class="small">Tuna flakes, onions, cheese.</p>
+      <b>RM 14.00</b>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
